@@ -80,7 +80,6 @@ Multi-user roles (Faculty / Department Head)
 
 Advanced Exam-Leave Clash Prevention
 
-Mobile-first UI
 
 🤝 Contributing
 Feel free to fork and contribute! If you have ideas for new features — open an issue or send a pull request 🚀
